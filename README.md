@@ -17,7 +17,7 @@ My work focuses on **systems security, identity & access architectures (IAM/SSI)
 * **[Bootloader](https://github.com/gfmanuel/Bootloader)** — Interactive 16-bit x86 Assembly bootloader (`0x7C00`) with a minimal BIOS-based CLI shell, tested on QEMU.
 
 #### Embedded & Hardware
-* *(Coming soon)* **arduino-bluetooth-rc-car** — Bluetooth-controlled 2WD vehicle built with Arduino Uno, L298N H-bridge, HC-SR04 ultrasonic parking sensor, and a 3D-printed chassis.
+* **[arduino-bluetooth-rc-car](https://github.com/gfmanuel/arduino-bluetooth-rc-car)** — Bluetooth-controlled 2WD vehicle built with Arduino Uno, L298N H-bridge, HC-SR04 ultrasonic parking sensor, and a 3D-printed chassis.
 
 ---
 
